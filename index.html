@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج فيديو — مودة</title>
+<style>
+  :root{--cream:#FFF8EA;--ink:#3D3226;--muted:#8a7357}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#FFFDF6,#FFF0D6 45%,#FBDDB6);
+       color:var(--ink);font-family:"Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:28px 18px 60px}
+  h1{font-size:22px;margin:0 0 6px}
+  p.lead{margin:0 0 26px;color:var(--muted);font-size:15px;line-height:1.7}
+  .clip{background:#fffdf7;border-radius:22px;padding:14px;margin:0 0 22px;
+        box-shadow:0 8px 22px rgba(74,59,42,.10)}
+  .clip h2{font-size:16px;margin:2px 0 10px}
+  video{width:100%;max-height:70vh;border-radius:14px;background:#000;display:block}
+  .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+  a.btn{display:inline-block;background:#3D3226;color:#fff;text-decoration:none;
+        padding:10px 16px;border-radius:12px;font-size:14px}
+  code{font-size:12px;color:var(--muted);word-break:break-all;direction:ltr;display:inline-block}
+  footer{margin-top:34px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <h1>نماذج فيديو</h1>
+  <p class="lead">ثلاثة نماذج قصيرة رأسية 1080×1920. كل رابط يفتح الفيديو مباشرة في المتصفح، ويمكن تنزيله من المشغّل.</p>
+
+  <section class="clip">
+    <h2>١. إعلان منتج — ٢٠ ثانية</h2>
+    <video controls playsinline preload="metadata" src="final-1-product-promo.mp4"></video>
+    <div class="row">
+      <a class="btn" href="final-1-product-promo.mp4" download>تنزيل الملف</a>
+      <code>final-1-product-promo.mp4</code>
+    </div>
+  </section>
+
+  <section class="clip">
+    <h2>٢. مقطع بودكاست — ٢٣ ثانية</h2>
+    <video controls playsinline preload="metadata" src="final-2-podcast-clip.mp4"></video>
+    <div class="row">
+      <a class="btn" href="final-2-podcast-clip.mp4" download>تنزيل الملف</a>
+      <code>final-2-podcast-clip.mp4</code>
+    </div>
+  </section>
+
+  <section class="clip">
+    <h2>٣. فيديو شرح — ٢٣ ثانية</h2>
+    <video controls playsinline preload="metadata" src="final-3-explainer.mp4"></video>
+    <div class="row">
+      <a class="btn" href="final-3-explainer.mp4" download>تنزيل الملف</a>
+      <code>final-3-explainer.mp4</code>
+    </div>
+  </section>
+
+  <footer>الروابط مباشرة ومتاحة لمن لديه الرابط.</footer>
+</main>
+</body>
+</html>
